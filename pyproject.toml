@@ -17,7 +17,7 @@ type = [
     "mypy==2.4.1",
 ]
 lint = [
-    "ruff==0.17.6",
+    "ruff==0.17.8",
 ]
 dev = [
     { include-group = "type" },
